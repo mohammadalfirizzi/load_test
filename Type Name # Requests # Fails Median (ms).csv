@@ -1,0 +1,5 @@
+Type	Name	# Requests	# Fails	Median (ms)	95%ile (ms)	99%ile (ms)	Average (ms)	Min (ms)	Max (ms)	Average size (bytes)	Current RPS	Current Failures/s
+GET	/a-Restaurant/console/cashier/1/orders	12	0	1100	6400	6400	1732.46	724	6385	74557	0	0
+GET	/a-Restaurant/restaurant/1/kitchen	5	0	1100	1200	1200	1048.04	880	1203	74557	0	0
+GET	/a-Restaurant/restaurant/1/table/101?session=f397ad03ba4f9048655d0d7a8b95141a380db86f&admin=a_user	21	0	8700	14000	17000	8653.28	2283	16813	2652940	0.3	0
+Aggregated	38	0	4300	14000	17000	5467.07	724	16813	1499452.87	0.3

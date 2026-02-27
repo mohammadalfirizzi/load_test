@@ -1,0 +1,12 @@
+for ($i = 5; $i -le 50; $i++) {
+    Write-Host "Running test with $i users"
+
+    locust -f customer.py `
+        --headless `
+        -u $i `
+        -r 1 `
+        --run-time 1m `
+        --csv=results_$i `
+        --html=report_$i.html `
+        --host=https://seagarden-uguisudani-dev.keisuu.net
+}

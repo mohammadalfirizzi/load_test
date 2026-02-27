@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Report List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Report Navigation</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Report</th>
+            <th>Before</th>
+            <th>After</th>
+        </tr>
+    </thead>
+    <tbody id="reportList"></tbody>
+</table>
+
+<script>
+const tbody = document.getElementById("reportList");
+
+for (let i = 5; i <= 50; i++) {
+
+    const row = document.createElement("tr");
+
+    row.innerHTML = `
+        <td>Report ${i}</td>
+        <td>
+            <a href="before/report_${i}.html" target="_blank">
+                Open Before
+            </a>
+        </td>
+        <td>
+            <a href="after/report_${i}.html" target="_blank">
+                Open After
+            </a>
+        </td>
+    `;
+
+    tbody.appendChild(row);
+}
+</script>
+
+</body>
+</html>
